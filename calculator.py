@@ -13,13 +13,6 @@ def divide(a, b):
     else:
         return "Помилка: ділення на нуль!"
 
-def modulo(a, b):
-    """Остача від ділення"""
-    if b != 0:
-        return a % b
-    else:
-        return "Помилка: ділення на нуль!"
-
 def power(a, b):
     """Піднесення числа a до степеня b"""
     return a ** b
