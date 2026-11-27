@@ -11,4 +11,4 @@
 Для запуску програми виконайте команду
 python calculator.py
 ## Автор
-[Ваше ім'я та група]
+Artem Berestetskyi CS-21
