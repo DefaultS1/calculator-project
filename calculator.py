@@ -13,7 +13,6 @@ def divide(a, b):
     else:
         return "Помилка: ділення на нуль!"
 
-<<<<<<< HEAD
 def modulo(a, b):
     if b != 0:
         return a % b
@@ -24,11 +23,11 @@ def power(a, b):
     """Піднесення числа a до степеня b"""
     return a ** b
 
-=======
+
 def power(a, b):
     """Піднесення числа a до степеня b"""
     return a ** b
->>>>>>> a0c77e2160663d91254c3cef17c94df0a0af943d
+
 
 print("=== Простий калькулятор ===")
 print("Операції: +, -, *, /, **, %")
@@ -40,7 +39,6 @@ while True:
     if operation.lower() == 'exit':
         print("До побачення!")
         break
-
     if operation not in ['+', '-', '*', '/', '**', '%']:
         print("Невірна операція!")
         continue
@@ -59,11 +57,9 @@ while True:
             result = divide(num1, num2)
         elif operation == '**':
             result = power(num1, num2)
-<<<<<<< HEAD
+
         elif operation == '%':
-=======
-        elif operation == '%': 
->>>>>>> a0c77e2160663d91254c3cef17c94df0a0af943d
+
             result = modulo(num1, num2)
 
         print(f"Результат: {result}")
